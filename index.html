@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1E3A8A" />
+  <script>
+    (function () {
+      var ids = ['archivo-lapis','newsprint','lavender-press','night-edition','gazette-mono','swiss-poster','forest-ochre','riso-pastel'];
+      var t = 'archivo-lapis';
+      try {
+        var s = localStorage.getItem('amic.theme.v1');
+        if (ids.indexOf(s) > -1) t = s;
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <title>Memoria AMIC – Estudio Editorial de Memorias Territoriales</title>
+  <meta name="description" content="Plataforma editorial interactiva para elaborar las memorias anuales de actuación de AMIC-UGT (associacioamic.cat) y Regularitza't (regularitzat.com) por territorios a partir de hojas de cálculo Excel/CSV e imágenes documentales." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AMIC-UGT · Memoria" />
+  <meta property="og:title" content="Memoria AMIC – Estudio Editorial de Memorias Territoriales" />
+  <meta property="og:description" content="Plataforma editorial interactiva para elaborar las memorias anuales de actuación de AMIC-UGT y Regularitza't por territorios con datos de Excel/CSV e imágenes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
